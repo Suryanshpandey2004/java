@@ -3,6 +3,8 @@
   <component name="ProjectModuleManager">
     <modules>
       <module fileurl="file://$PROJECT_DIR$/Desktop.iml" filepath="$PROJECT_DIR$/Desktop.iml" />
+      <module fileurl="file://$PROJECT_DIR$/array_arraylist/array_arraylist.iml" filepath="$PROJECT_DIR$/array_arraylist/array_arraylist.iml" />
+      <module fileurl="file://$PROJECT_DIR$/array_arraylist/basics/basics.iml" filepath="$PROJECT_DIR$/array_arraylist/basics/basics.iml" />
     </modules>
   </component>
 </project>
